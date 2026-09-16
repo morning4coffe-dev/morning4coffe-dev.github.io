@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fluestic is a focused Windows interface for restic backup plans, schedules, snapshots, restores, and repository maintenance.">
+  <meta name="description" content="Fluestic is a Windows interface for restic. Set up backup plans and schedules, browse snapshots, restore files, and maintain repositories.">
   <meta name="theme-color" content="#2d67ea">
   <title>Fluestic — Backup management for Windows</title>
   <link rel="canonical" href="https://morning4coffe-dev.github.io/fluestic/">
@@ -14,7 +14,7 @@
   <header class="topbar">
     <div class="topbar-inner shell">
       <a class="brand" href="/">
-        <img src="/assets/brand.svg" alt="">
+        <img src="/assets/avatar.png" alt="" width="256" height="256">
         <span>Morning4coffe</span>
       </a>
       <nav class="main-nav" aria-label="Primary navigation">
@@ -30,22 +30,22 @@
       <div>
         <div class="product-lockup">
           <img src="/assets/fluestic/icon.svg" alt="Fluestic icon" width="80" height="80" decoding="async">
-          <span class="badge">Coming to Microsoft Store</span>
+          <span class="badge">Microsoft Store</span>
         </div>
         <p class="eyebrow">Backup manager for Windows</p>
-        <h1>Backups without command-line friction.</h1>
+        <h1>A Windows UI for restic.</h1>
         <p class="product-hero-copy">
-          Fluestic gives restic a focused Windows interface for backup plans,
-          schedules, snapshots, retention, restores, and repository maintenance.
+          Choose folders and a restic repository, set a schedule, and check the
+          results of each run. Browse snapshots when you need to restore a file.
         </p>
         <div class="hero-actions">
-          <span class="button primary disabled">Store release in preparation</span>
+          <a class="button primary" href="https://apps.microsoft.com/detail/9PM0LQZ0CWSP">Get from Microsoft Store</a>
           <a class="button" href="https://morning4coffe-dev.github.io/fluestic-site/support/">Get support</a>
         </div>
       </div>
       <div class="product-visual">
         <a class="screenshot-frame screenshot-link" href="/assets/fluestic/dashboard.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic dashboard screenshot">
-          <img src="/assets/fluestic/dashboard.png" alt="Fluestic Home dashboard showing backup health, restore points, schedules, and recent activity" width="1600" height="900" decoding="async" fetchpriority="high">
+          <img src="/assets/fluestic/dashboard.png" alt="Fluestic Home dashboard showing backup health, restore points, schedules, and recent activity" width="1920" height="1080" decoding="async" fetchpriority="high">
           <span class="screenshot-open" aria-hidden="true">Open full size</span>
         </a>
         <div class="product-signature signature-fluestic">
@@ -55,8 +55,8 @@
       </div>
     </section>
 
-    <div class="fact-strip shell" aria-label="Fluestic product facts">
-      <div class="fact"><strong>Windows 10 and 11</strong><span>Focused desktop experience</span></div>
+    <div class="fact-strip shell" role="group" aria-label="Fluestic product facts">
+      <div class="fact"><strong>Windows 10 and 11</strong><span>Available from Microsoft Store</span></div>
       <div class="fact"><strong>Local configuration</strong><span>Settings and activity stay on the device</span></div>
       <div class="fact"><strong>Powered by restic</strong><span>Uses its repository format and storage backends</span></div>
     </div>
@@ -65,21 +65,40 @@
       <div class="section-heading">
         <div>
           <p class="eyebrow">What it does</p>
-          <h2>Plan, protect, restore.</h2>
+          <h2>From backup plan to file restore.</h2>
         </div>
-        <p>Fluestic brings the backup lifecycle into one coherent Windows application.</p>
+        <p>Set retention rules, inspect restore points, and run repository maintenance without composing restic commands.</p>
       </div>
       <div class="feature-grid">
-        <article class="feature-card"><h3>Reusable backup plans</h3><p>Choose folders, destinations, schedules, and retention settings once, then run with confidence.</p></article>
+        <article class="feature-card"><h3>Reusable backup plans</h3><p>Choose source folders, a repository, a schedule, and retention rules. Save them as a plan for future runs.</p></article>
         <article class="feature-card"><h3>Snapshot browsing</h3><p>Search restore points, inspect backed-up content, and restore selected files when needed.</p></article>
-        <article class="feature-card"><h3>Repository care</h3><p>Run integrity checks, retention, pruning, statistics, unlock, and index maintenance.</p></article>
+        <article class="feature-card"><h3>Repository maintenance</h3><p>Run integrity checks, retention, pruning, statistics, unlock, and index maintenance.</p></article>
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Inside the app</p>
+          <h2>Set up, protect, and restore.</h2>
+        </div>
+        <p>Follow a guided setup, monitor completed backups, browse restore points, and maintain the repository from one Windows app.</p>
+      </div>
+      <div class="gallery">
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/02-guided-setup.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic guided setup screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/02-guided-setup.png" alt="Fluestic guided backup setup" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/03-backup-complete.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic completed backup screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/03-backup-complete.png" alt="Fluestic completed backup summary" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/04-backup-schedule.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic backup schedule screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/04-backup-schedule.png" alt="Fluestic backup schedule settings" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/05-restore-points.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic restore points screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/05-restore-points.png" alt="Fluestic restore points browser" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/06-browse-restore-point.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic restore point contents screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/06-browse-restore-point.png" alt="Fluestic restore point file browser" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/07-settings.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic settings screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/07-settings.png" alt="Fluestic application settings" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
+        <a class="screenshot-frame screenshot-link" href="/assets/fluestic/08-maintenance.png" target="_blank" rel="noopener" aria-label="Open the full-size Fluestic repository maintenance screenshot"><img loading="lazy" decoding="async" src="/assets/fluestic/08-maintenance.png" alt="Fluestic repository maintenance tools" width="1920" height="1080"><span class="screenshot-open" aria-hidden="true">Open full size</span></a>
       </div>
     </section>
 
     <section class="cta-panel shell">
       <div>
         <p class="eyebrow">Privacy and support</p>
-        <h2>Your backup destination stays your choice.</h2>
+        <h2>Choose where backups are stored.</h2>
         <p>
           Fluestic has no ads, analytics, telemetry, or tracking. Backup data
           is sent only to the repository you configure.

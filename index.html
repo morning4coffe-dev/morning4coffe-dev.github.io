@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Morning4coffe builds thoughtful Windows apps for writing, subscription tracking, and reliable backups.">
+  <meta name="description" content="Windows apps by Morning4coffe: write stories with Storylines, track subscription renewals with Recurrents, and manage restic backups with Fluestic.">
   <meta name="theme-color" content="#db651e">
-  <title>Morning4coffe — Independent Windows apps</title>
+  <title>Morning4coffe — Storylines, Recurrents &amp; Fluestic</title>
   <link rel="canonical" href="https://morning4coffe-dev.github.io/">
-  <link rel="icon" href="/assets/brand.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/avatar.png" type="image/png">
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner shell">
       <a class="brand" href="/">
-        <img src="/assets/brand.svg" alt="">
+        <img src="/assets/avatar.png" alt="" width="256" height="256">
         <span>Morning4coffe</span>
       </a>
       <nav class="main-nav" aria-label="Primary navigation">
         <a href="#projects">Apps</a>
-        <a href="#approach">Approach</a>
+        <a href="#approach">Details</a>
         <a href="https://github.com/morning4coffe-dev">GitHub</a>
       </nav>
     </div>
@@ -28,11 +28,11 @@
   <main>
     <section class="publisher-hero shell">
       <div>
-        <p class="eyebrow">Independent Windows apps</p>
-        <h1>Useful software, made with care.</h1>
+        <p class="eyebrow">Apps for Windows</p>
+        <h1>Write. Track.<br>Back up.</h1>
         <p class="hero-copy">
-          Morning4coffe creates focused tools for the work people want to keep:
-          stories, recurring commitments, and dependable backups.
+          Storylines for chapters and characters. Recurrents for subscription
+          renewals. Fluestic for restic backups.
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore the apps</a>
@@ -40,19 +40,19 @@
         </div>
       </div>
 
-      <div class="hero-stage" aria-label="Morning4coffe applications">
+      <div class="hero-stage" role="group" aria-label="Morning4coffe applications">
         <div class="app-stack">
           <a class="stack-card" href="/storylines/">
             <img src="/assets/storylines/icon.png" alt="" width="232" height="264" decoding="async">
-            <span><strong>Storylines</strong>Write stories with structure.</span>
+            <span><strong>Storylines</strong>Chapters and characters.</span>
           </a>
           <a class="stack-card" href="/recurrents/">
             <img src="/assets/recurrents/icon.png" alt="" width="300" height="300" decoding="async">
-            <span><strong>Recurrents</strong>Stay ahead of renewals.</span>
+            <span><strong>Recurrents</strong>Subscriptions and renewals.</span>
           </a>
           <a class="stack-card" href="/fluestic/">
             <img src="/assets/fluestic/icon.svg" alt="" width="80" height="80" decoding="async">
-            <span><strong>Fluestic</strong>Make restic approachable.</span>
+            <span><strong>Fluestic</strong>Backups powered by restic.</span>
           </a>
         </div>
       </div>
@@ -62,11 +62,10 @@
       <div class="section-heading">
         <div>
           <p class="eyebrow">The apps</p>
-          <h2>Three focused tools. No clutter.</h2>
+          <h2>Three apps, at a glance.</h2>
         </div>
         <p>
-          Each app is designed around a clear job, a native Windows experience,
-          and straightforward control over your data.
+          All three apps are available on the Microsoft Store.
         </p>
       </div>
 
@@ -75,8 +74,8 @@
           <img class="project-icon" src="/assets/storylines/icon.png" alt="Storylines icon" width="232" height="264" decoding="async">
           <h3>Storylines</h3>
           <p>
-            A chapter-based writing workspace with character tools, focused
-            drafting, story analysis, autosave, and recovery.
+            Organize a manuscript into chapters, keep character notes alongside
+            your draft, and write in Focus Mode with autosave and recovery.
           </p>
           <div class="badge-row">
             <span class="badge">Windows</span>
@@ -92,8 +91,8 @@
           <img class="project-icon" src="/assets/recurrents/icon.png" alt="Recurrents icon" width="300" height="300" decoding="async">
           <h3>Recurrents</h3>
           <p>
-            Track subscriptions, understand upcoming costs, and avoid
-            surprise renewals from one calm dashboard.
+            Keep a list of subscriptions, see the next payment dates, and review
+            recurring costs by category. Add OneDrive sync if you want it.
           </p>
           <div class="badge-row">
             <span class="badge">Windows</span>
@@ -109,13 +108,13 @@
           <img class="project-icon" src="/assets/fluestic/icon.svg" alt="Fluestic icon" width="80" height="80" decoding="async">
           <h3>Fluestic</h3>
           <p>
-            A modern Windows interface for restic backup plans, schedules,
-            snapshots, restores, retention, and maintenance.
+            Set up restic backup plans, schedule runs, browse snapshots,
+            and restore files from a Windows interface.
           </p>
           <div class="badge-row">
             <span class="badge">Windows</span>
             <span class="badge">Local-first</span>
-            <span class="badge">Coming to Store</span>
+            <span class="badge">Microsoft Store</span>
           </div>
           <div class="card-actions">
             <a class="button primary" href="/fluestic/">Explore Fluestic</a>
@@ -127,22 +126,32 @@
     <section class="section shell" id="approach">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">How we build</p>
-          <h2>Clear purpose over feature noise.</h2>
+          <p class="eyebrow">Before you start</p>
+          <h2>Source, sync, and storage.</h2>
         </div>
       </div>
       <div class="feature-grid">
         <article class="feature-card">
-          <h3>Native and familiar</h3>
-          <p>Windows-first interfaces that respect platform conventions and keyboard workflows.</p>
+          <h3>Code you can explore</h3>
+          <p>
+            <a href="https://github.com/morning4coffe-dev/storylines">Storylines</a>
+            and <a href="https://github.com/morning4coffe-dev/recurrents">Recurrents</a>
+            are developed on GitHub. Browse the source, report bugs, or contribute.
+          </p>
         </article>
         <article class="feature-card">
-          <h3>Data boundaries explained</h3>
-          <p>Every product page links to plain-language privacy information and support guidance.</p>
+          <h3>Optional OneDrive sync</h3>
+          <p>
+            Recurrents can sync through your OneDrive app folder when you sign in.
+            See its <a href="/recurrents/privacy/">privacy policy</a> for the details.
+          </p>
         </article>
         <article class="feature-card">
-          <h3>Built for real work</h3>
-          <p>Autosave, recovery, scheduling, and maintenance features are designed for everyday reliability.</p>
+          <h3>restic repositories</h3>
+          <p>
+            Fluestic uses restic's repository format and storage backends.
+            You choose the backup destination; Fluestic handles plans, snapshots, and restores.
+          </p>
         </article>
       </div>
     </section>
@@ -151,8 +160,16 @@
   <footer class="site-footer shell">
     <span>&copy; 2026 Morning4coffe</span>
     <div class="footer-links">
-      <a href="https://github.com/morning4coffe-dev">GitHub</a>
-      <a href="https://x.com/morning4coffe">X</a>
+      <a class="social-link" href="https://github.com/morning4coffe-dev" aria-label="GitHub" title="GitHub">
+        <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <use href="/assets/social-icons.svg#github"></use>
+        </svg>
+      </a>
+      <a class="social-link" href="https://x.com/morning4coffe" aria-label="X" title="X">
+        <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <use href="/assets/social-icons.svg#x"></use>
+        </svg>
+      </a>
     </div>
   </footer>
 </body>
