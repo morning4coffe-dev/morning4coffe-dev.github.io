@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Recurrents privacy policy, telemetry disclosure, and OneDrive synchronization details.">
+  <meta name="description" content="How Recurrents handles accounts, subscription data, purchases, and deletion.">
   <meta name="theme-color" content="#159653">
-  <title>Privacy — Recurrents</title>
+  <title>Privacy policy — Recurrents</title>
   <link rel="canonical" href="https://morning4coffe-dev.github.io/recurrents/privacy/">
   <link rel="icon" href="/assets/recurrents/icon.png" type="image/png">
   <link rel="stylesheet" href="/assets/styles.css">
@@ -24,47 +24,84 @@
 
   <main class="shell">
     <article class="document">
-      <p class="eyebrow">Last modified December 23, 2023</p>
-      <h1>Privacy</h1>
-
-      <h2>Anonymous telemetry</h2>
+      <p class="eyebrow">Updated <time datetime="2026-12-15">December 15, 2026</time></p>
+      <h1>Recurrents privacy policy</h1>
       <p>
-        Recurrents collects anonymous, aggregate telemetry to improve the user
-        experience. Examples include how often a subscription is added or removed.
-        This information is not personally identifiable.
+        Morning4coffe publishes Recurrents, a subscription tracker. This policy covers version 1.0 and the browser
+        preview. For older Windows versions that sync with OneDrive, see the
+        <a href="legacy/">previous privacy policy</a>.
       </p>
       <p>
-        Telemetry is used to understand product interactions and guide future
-        development. It is not used for marketing or sales and is not shared with third parties.
+        For privacy questions or requests, email
+        <a href="mailto:recurrents+caffestudios@outlook.com">recurrents+caffestudios@outlook.com</a>.
       </p>
 
-      <h2>Microsoft sign-in and OneDrive</h2>
+      <h2>Using Recurrents without an account</h2>
       <p>
-        When you sign in with a Microsoft account, Recurrents uploads app data
-        exclusively to your personal OneDrive. The app requests access only to
-        its app-specific folder, which OneDrive creates automatically.
+        Your subscriptions, payments, categories, and settings are stored on your device. The app requests currency
+        rates from Frankfurter using currency codes. Frankfurter receives the connection information needed to serve
+        that request. Text you paste or share into Add from text is processed on your device.
       </p>
       <p>
-        No user data is sent to Morning4coffe servers. For Microsoft's data
-        practices, review the
-        <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.
-      </p>
-
-      <h2>Changes to this policy</h2>
-      <p>
-        Morning4coffe may update this policy when Recurrents or its data
-        practices change. Material changes will be reflected here with an updated modification date.
+        The browser preview stores your data in your browser and runs without accounts, cloud sync, purchases, or crash
+        reporting. GitHub Pages receives connection information such as your IP address when you visit the site.
       </p>
 
-      <h2>Contact</h2>
+      <h2>Accounts and sync</h2>
       <p>
-        Privacy questions can be submitted through
-        <a href="https://github.com/morning4coffe-dev/recurrents/issues/new">Recurrents support on GitHub</a>.
+        If you sign in, Supabase stores your email address, sign-in provider, and account ID. We use that information
+        to authenticate you and provide account features. If you choose Google or Microsoft to sign in, that provider
+        supplies your email address. Recurrents uses session tokens to keep you signed in.
       </p>
-      <div class="document-actions">
-        <a class="button primary" href="/recurrents/">Back to Recurrents</a>
-        <a class="button" href="https://github.com/morning4coffe-dev/recurrents/blob/main/privacy-policy.md">Source policy</a>
-      </div>
+      <p>
+        When sync is available to your signed-in account, Recurrents stores a cloud copy of your tracked subscriptions,
+        custom categories, payments, and price changes in Supabase so you can access them on your other devices. This
+        includes details you enter such as prices, billing dates, notes, names of people you share a plan with, payment
+        method labels, and links to manage subscriptions. Access to the cloud copy is restricted to your account.
+        Device settings such as theme, budget, and reminder preferences stay on your device.
+      </p>
+
+      <h2>Recurrents Pro purchases</h2>
+      <p>
+        Google Play processes Android purchases. Recurrents sends the product ID and purchase token to our service,
+        which uses RevenueCat and Google Play to verify the purchase. Google Play receives a random account ID to
+        associate the purchase with your account. We store your Pro status, the store it came from, and any expiry.
+        Where web checkout is offered, the checkout passes your account ID to RevenueCat and Paddle. Paddle processes
+        the payment and receives payment details directly.
+      </p>
+
+      <h2>Crash reports and feedback</h2>
+      <p>
+        In versions that offer crash reporting, it is off by default. If you enable it, Sentry receives diagnostic
+        information such as the error type and stack trace, app version, operating system, and runtime. Recurrents
+        removes personal details and subscription data from the report before sending it. You can turn reporting off
+        in Settings.
+      </p>
+      <p>
+        Send feedback opens a draft in your email app with the app version and platform filled in. If you send it, we
+        use your message and email address to respond to you. Recurrents does not sell personal data or use advertising
+        or usage analytics in version 1.0.
+      </p>
+
+      <h2 id="deletion">Retention and account deletion</h2>
+      <p>
+        We keep your account and synced data while you have an account. You can delete your account in the app under
+        Settings, then Account, or use the <a href="/recurrents/delete-account/">account deletion page</a>.
+        Deletion removes your sign-in, synced subscription data, and Pro record, and requests removal of the linked
+        RevenueCat customer record. Copies on your devices are yours to keep or remove. The store that handled your
+        payment may keep its own transaction records for accounting, fraud prevention, or legal obligations.
+      </p>
+      <p>
+        If you have an active recurring payment, manage it with the store that billed you. Account deletion does not
+        cancel store billing.
+      </p>
+
+      <h2>Your privacy rights</h2>
+      <p>
+        You can contact us to ask for a copy or correction of your information, request deletion, or object to or
+        restrict its use where applicable. You can also complain to your local data protection authority. Recurrents
+        is intended for adults.
+      </p>
     </article>
   </main>
 
