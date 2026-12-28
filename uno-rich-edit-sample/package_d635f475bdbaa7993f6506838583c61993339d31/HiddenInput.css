@@ -1,0 +1,26 @@
+/* !important because Uno sets its own inline styles on the textarea each time it moves it. */
+.show-hidden-input #uno-input {
+  position: fixed !important;
+  inset: auto 48px 76px auto !important;
+  box-sizing: border-box !important;
+  width: 720px !important;
+  height: 112px !important;
+  padding: 10px 16px !important;
+  opacity: 1 !important;
+  color: #132033 !important;
+  background: #FFFFFF !important;
+  outline: 4px solid #DB651E !important;
+  border-radius: 4px !important;
+  font: 28px/1.35 "Cascadia Code", Consolas, monospace !important;
+}
+
+.show-hidden-input::after {
+  content: "The hidden textarea: all the browser ever sees";
+  position: fixed;
+  right: 48px;
+  bottom: 196px;
+  width: 724px;
+  color: #AD430F;
+  font: 700 22px/1.3 "Open Sans", "Segoe UI", sans-serif;
+  pointer-events: none;
+}
