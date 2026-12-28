@@ -1,7 +1,9 @@
 Assets/Fonts/NotoColorEmoji-Stage.ttf
 Assets/Fonts/README.md
 Assets/SharedAssets.md
+fonts/NotoSansArabic-Regular.ttf
 fonts/NotoSansJP-Stage.otf
+fonts/NotoSansMath-Stage.ttf
 fonts/README.md
 staticwebapp.config.json
 web.config
